@@ -1,0 +1,35 @@
+{
+  "model_name": "Random Forest",
+  "saved_at": "2026-08-14T13:37:37.860520",
+  "bundle_version": "1.0",
+  "n_features": 80,
+  "feature_names_sample": [
+    "14",
+    "21",
+    "22",
+    "26",
+    "28",
+    "31",
+    "33",
+    "37",
+    "38",
+    "40"
+  ],
+  "test_roc_auc": 0.7789,
+  "test_f1_macro": 0.5626,
+  "test_mcc": 0.1969,
+  "test_accuracy": 0.9331,
+  "smote_report": {
+    "method": "SMOTE",
+    "k_neighbors": 5,
+    "before_counts": {
+      "-1": 1170,
+      "1": 83
+    },
+    "after_counts": {
+      "-1": 1170,
+      "1": 1170
+    },
+    "samples_added": 1087
+  }
+}
